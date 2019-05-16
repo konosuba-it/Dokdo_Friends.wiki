@@ -5,6 +5,7 @@
 # head 태그에는 아래의 태그들만 사용해 주시길 바랍니다.
 ## meta 태그
 ## title 태그
+## link(css), style 태그
 # 그 외의 태그들은 body 태그 안에 넣어주세요.
 
 ==script 태그는 왠만하면 <nowiki></body></nowiki> 바로 위에 넣어주세요.==
