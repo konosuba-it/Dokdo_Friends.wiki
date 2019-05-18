@@ -10,6 +10,10 @@
 # 독도의 위치와 국가별 독도 명칭에 대해 간단하게 소개합니다.
 # 자세한 내용은 [https://github.com/konosuba-it/Dokdo_Friends/blob/master/where/index.html 여기]를 통해 확인하세요.
 
+====독도의 명칭(완)====
+# 독도의 명칭에 대해 소개합니다.
+# 자세한 내용은 [https://github.com/konosuba-it/Dokdo_Friends/blob/master/name/index.html 여기]를 통해 확인하세요.
+
 ====일본의 억지 주장과 반박(미)====
 # 일본의 억지 주장들을 보고, 하나하나씩 반박해 나갑니다.
 # 억지 주장, 반박 순으로 나아갑니다.
